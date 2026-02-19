@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "scheme": "sparkchess",
+    "name": "spark chess",
+    "slug": "spark",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo1-1024.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-logo1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "pan",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo1-foreground.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.mohanprasanth.spark"
+    },
+    "web": {
+      "favicon": "./assets/logo1.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1d478df7-b504-447e-a741-926f5d291196"
+      }
+    }
+  }
+}
